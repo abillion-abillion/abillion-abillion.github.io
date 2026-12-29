@@ -290,3 +290,13 @@ body > * {
 .guide-article .tip{background:#f6f4ed!important}
 .guide-back-btn{background:#173a2f!important;color:#fff!important;border-color:#173a2f!important}
 .guide-back-btn:hover{background:#112b23!important}
+
+/* The guide layout must also remain legible if scripts are blocked or still loading. */
+body:not(:has(>.guide-shell))> :is(h1,.subtitle,.analogy,.section-label,.flow,.ratio-cards,.accounts,.example,.tip,.footer,.guide-hero-img,.guide-back-wrap){width:min(1120px,calc(100% - 40px));margin-left:auto!important;margin-right:auto!important}
+body:not(:has(>.guide-shell))>.chip{margin-left:max(20px,calc((100% - 1120px)/2))!important}
+body:not(:has(>.guide-shell))>h1,body:not(:has(>.guide-shell))>h1 span{color:#173a2f!important}
+body:not(:has(>.guide-shell))>div:not(#jw-site-header,.chip,.guide-hero-img,.guide-back-wrap){max-width:min(1120px,calc(100% - 40px));margin-left:auto!important;margin-right:auto!important}
+.guide-hero .guide-hero-img{margin:1.6rem 0 0!important;max-width:820px;border:1px solid #dcded7;border-radius:10px!important}
+.guide-hero .guide-hero-img svg{display:block;width:100%;height:auto}
+.guide-article{min-width:0}
+.guide-article .section-label{color:#285c47!important;font-weight:750}

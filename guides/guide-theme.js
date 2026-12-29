@@ -22,14 +22,15 @@ const GUIDE_SUMMARIES = {
 };
 
 function buildGuideTheme() {
-  const nav = document.querySelector('.site-nav');
+  const nav = document.getElementById('jw-site-header') || document.querySelector('.site-nav');
   const mobileMenu = document.querySelector('.site-mobile-menu');
   const backWrap = document.querySelector('.guide-back-wrap');
+  const illustration = document.querySelector('.guide-hero-img');
   const chip = document.querySelector('.chip');
   const title = document.querySelector('h1');
   const subtitle = document.querySelector('.subtitle');
 
-  if (!nav || !mobileMenu || !backWrap || !title) return;
+  if (!nav || !backWrap || !title || nav.parentNode !== backWrap.parentNode) return;
   if (document.querySelector('.guide-shell')) return;
 
   const shell = document.createElement('main');
@@ -54,11 +55,13 @@ function buildGuideTheme() {
     hero.appendChild(note);
   }
 
+  if (illustration) hero.appendChild(illustration);
+
   const article = document.createElement('article');
   article.className = 'guide-article';
 
   const collected = [];
-  let node = mobileMenu.nextSibling;
+  let node = (mobileMenu && mobileMenu.parentNode === nav.parentNode ? mobileMenu : nav).nextSibling;
   while (node && node !== backWrap) {
     const next = node.nextSibling;
     if (node.nodeType === Node.ELEMENT_NODE) {
