@@ -1,0 +1,38 @@
+/* JW Financial public-page palette. Keep individual pages' functionality intact. */
+:root {
+  --primary:#285c47; --primary-light:#44755c; --primary-dark:#173a2f;
+  --accent:#b6a27a; --bg:#fefdf9; --bg-section:#f6f4ed; --bg-tint:#f6f4ed;
+  --surface:#fff; --white:#fff; --text-primary:#202c25; --text-secondary:#526259;
+  --text-muted:#657168; --border:#dcded7; --border-light:#e5e7e0;
+  --paper:#fefdf9; --ink:#202c25; --green:#285c47; --soft:#f6f4ed;
+  --muted:#68756c; --line:#dcded7;
+}
+body[data-jw-brand]{background:var(--bg);color:var(--text-primary)}
+/* Editorial introduction: match the column and weekly archive layout. */
+body:is([data-jw-brand="services"],[data-jw-brand="reviews"],[data-jw-brand="freebie"],[data-jw-brand="diagnosis"],[data-jw-brand="tips"],[data-jw-brand="guides"],[data-jw-brand="education"]) .hero{
+  min-height:0;max-width:1200px;margin:0 auto;align-items:flex-start;justify-content:flex-start;
+  text-align:left;padding:clamp(110px,10vw,150px) 40px 42px;background:transparent;border-bottom:1px solid var(--border)
+}
+body:is([data-jw-brand="services"],[data-jw-brand="reviews"],[data-jw-brand="freebie"],[data-jw-brand="diagnosis"],[data-jw-brand="tips"],[data-jw-brand="guides"],[data-jw-brand="education"]) .hero::before,
+body[data-jw-brand="services"] .hero::after{display:none}
+body[data-jw-brand] .hero h1{color:#173a2f;letter-spacing:-.045em;line-height:1.2}
+body[data-jw-brand] .hero h1 em{color:#285c47}
+body[data-jw-brand] .hero-label{font-weight:700;color:#8a724d;letter-spacing:.16em}
+body[data-jw-brand] .hero-divider{margin-left:0;background:#b6a27a}
+body[data-jw-brand] .hero-badges{justify-content:flex-start}
+body[data-jw-brand] .hero-badge{background:#f6f4ed;color:#285c47}
+body[data-jw-brand] .hero-eyebrow{font-weight:700;color:#8a724d}
+body[data-jw-brand] .hero-eyebrow::before,body[data-jw-brand] .hero-eyebrow::after{background:#b6a27a}
+body[data-jw-brand="consult"] .hero-intro{background:#f6f4ed;border-left-color:#b6a27a}
+body[data-jw-brand] .cta-section{background:#f6f4ed;border-top:1px solid #dcded7}
+body[data-jw-brand] .cta-section::before{display:none}
+body[data-jw-brand="careers"] .career-hero{background:#f6f4ed;color:#173a2f}
+body[data-jw-brand="careers"] .career-hero h1{color:#173a2f}
+body[data-jw-brand="careers"] .career-hero .eyebrow{color:#8a724d}
+body[data-jw-brand="careers"] .career-hero .hero-lead{color:#526259}
+body[data-jw-brand="diagnosis"]{--green:#4caf7d}
+@media(max-width:700px){
+  body:is([data-jw-brand="services"],[data-jw-brand="reviews"],[data-jw-brand="freebie"],[data-jw-brand="diagnosis"],[data-jw-brand="tips"],[data-jw-brand="guides"],[data-jw-brand="education"]) .hero{padding:100px 22px 32px}
+  body[data-jw-brand] .hero h1{letter-spacing:-.035em}
+  body[data-jw-brand] .hero-stats{gap:1.2rem;flex-wrap:wrap}
+}
