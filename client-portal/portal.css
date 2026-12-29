@@ -2,19 +2,19 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
 
 :root {
-  --bg: #0c1117;
-  --bg-accent: #131a24;
-  --bg-elevated: #1a2332;
-  --surface: rgba(26, 35, 50, 0.85);
-  --surface-soft: rgba(20, 30, 42, 0.6);
+  --bg: #112b23;
+  --bg-accent: #173a2f;
+  --bg-elevated: #204539;
+  --surface: rgba(32, 69, 57, 0.85);
+  --surface-soft: rgba(23, 58, 47, 0.6);
   --surface-glass: rgba(255, 255, 255, 0.04);
-  --brand: #7a9e58;
-  --brand-strong: #5c7a3e;
-  --brand-glow: rgba(122, 158, 88, 0.15);
-  --brand-subtle: rgba(122, 158, 88, 0.08);
-  --ink: #e8ecf1;
-  --ink-soft: #8899ae;
-  --ink-muted: #566a80;
+  --brand: #c7b48d;
+  --brand-strong: #b6a27a;
+  --brand-glow: rgba(182, 162, 122, 0.15);
+  --brand-subtle: rgba(182, 162, 122, 0.08);
+  --ink: #f6f4ed;
+  --ink-soft: #bbc9bf;
+  --ink-muted: #a6b9ac;
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.14);
   --ok: #63d4b4;
@@ -23,7 +23,7 @@
   --info: #65b8e8;
   --shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
   --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.2);
-  --glow-brand: 0 0 40px rgba(122, 158, 88, 0.12);
+  --glow-brand: 0 0 40px rgba(182, 162, 122, 0.12);
   --radius-xl: 24px;
   --radius-lg: 18px;
   --radius-md: 14px;
@@ -48,9 +48,9 @@ body {
   color: var(--ink);
   font-family: "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
   background:
-    radial-gradient(circle at 14% -8%, rgba(122, 158, 88, 0.2), transparent 32%),
-    radial-gradient(circle at 90% 0%, rgba(72, 116, 170, 0.18), transparent 34%),
-    linear-gradient(165deg, #0a0f15 0%, var(--bg) 48%, #0e151f 100%);
+    radial-gradient(circle at 14% -8%, rgba(182, 162, 122, 0.2), transparent 32%),
+    radial-gradient(circle at 90% 0%, rgba(40, 92, 71, 0.18), transparent 34%),
+    linear-gradient(165deg, #0f271f 0%, var(--bg) 48%, #173a2f 100%);
 }
 
 body::before {
@@ -61,7 +61,7 @@ body::before {
   z-index: -1;
   opacity: 0.16;
   background-image:
-    radial-gradient(circle at 80% 82%, rgba(122, 158, 88, 0.14), transparent 38%),
+    radial-gradient(circle at 80% 82%, rgba(182, 162, 122, 0.14), transparent 38%),
     repeating-linear-gradient(
       0deg,
       rgba(255, 255, 255, 0.03) 0,
@@ -109,7 +109,7 @@ button {
   border: 1px solid transparent;
   border-radius: 999px;
   background: linear-gradient(135deg, var(--brand), var(--brand-strong));
-  color: #f7faec;
+  color: #112b23;
   padding: 11px 16px;
   font-weight: 700;
   letter-spacing: 0.01em;
@@ -143,7 +143,7 @@ button:disabled {
 }
 
 *:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--brand) 88%, #dce8cf);
+  outline: 2px solid color-mix(in srgb, var(--brand) 88%, #e6d7b5);
   outline-offset: 2px;
 }
 
@@ -239,10 +239,10 @@ p {
   position: relative;
   overflow: hidden;
   background: linear-gradient(180deg, rgba(24, 34, 46, 0.78), rgba(16, 23, 33, 0.86));
-  border: 1px solid rgba(122, 158, 88, 0.26);
+  border: 1px solid rgba(182, 162, 122, 0.26);
   border-radius: var(--radius-xl);
   padding: clamp(28px, 4vw, 40px);
-  box-shadow: var(--shadow), 0 0 80px rgba(122, 158, 88, 0.08);
+  box-shadow: var(--shadow), 0 0 80px rgba(182, 162, 122, 0.08);
   backdrop-filter: blur(24px) saturate(1.2);
 }
 
@@ -341,8 +341,8 @@ p {
 .session-meta {
   padding: 9px 14px;
   border-radius: 999px;
-  border: 1px solid rgba(122, 158, 88, 0.36);
-  background: rgba(122, 158, 88, 0.16);
+  border: 1px solid rgba(182, 162, 122, 0.36);
+  background: rgba(182, 162, 122, 0.16);
   color: #d9e6cb;
   font-size: 12px;
   font-weight: 700;
@@ -417,9 +417,9 @@ p {
 
 .admin-card {
   background:
-    linear-gradient(180deg, rgba(122, 158, 88, 0.1), transparent 42%),
+    linear-gradient(180deg, rgba(182, 162, 122, 0.1), transparent 42%),
     var(--surface);
-  border-color: rgba(122, 158, 88, 0.3);
+  border-color: rgba(182, 162, 122, 0.3);
 }
 
 .admin-grid,
@@ -572,8 +572,8 @@ p {
 }
 
 .customer-item.active {
-  border-color: rgba(122, 158, 88, 0.44);
-  background: linear-gradient(135deg, rgba(122, 158, 88, 0.16), rgba(255, 255, 255, 0.03));
+  border-color: rgba(182, 162, 122, 0.44);
+  background: linear-gradient(135deg, rgba(182, 162, 122, 0.16), rgba(255, 255, 255, 0.03));
 }
 
 .customer-item-head,
@@ -599,9 +599,9 @@ p {
   justify-content: center;
   padding: 5px 10px;
   border-radius: 999px;
-  background: rgba(122, 158, 88, 0.16);
+  background: rgba(182, 162, 122, 0.16);
   color: #d8e4c8;
-  border: 1px solid rgba(122, 158, 88, 0.3);
+  border: 1px solid rgba(182, 162, 122, 0.3);
   font-size: 10px;
   font-weight: 700;
 }
@@ -611,8 +611,8 @@ p {
   grid-template-columns: minmax(0, 1fr) 256px;
   gap: 16px;
   background:
-    radial-gradient(circle at top right, rgba(122, 158, 88, 0.22), transparent 42%),
-    linear-gradient(160deg, rgba(14, 20, 30, 0.92), rgba(26, 35, 50, 0.82));
+    radial-gradient(circle at top right, rgba(182, 162, 122, 0.22), transparent 42%),
+    linear-gradient(160deg, rgba(14, 20, 30, 0.92), rgba(32, 69, 57, 0.82));
 }
 
 .hero-topline {
@@ -645,8 +645,8 @@ p {
   align-items: center;
   padding: 7px 11px;
   border-radius: 999px;
-  border: 1px solid rgba(122, 158, 88, 0.28);
-  background: rgba(122, 158, 88, 0.14);
+  border: 1px solid rgba(182, 162, 122, 0.28);
+  background: rgba(182, 162, 122, 0.14);
   color: #dbe7cc;
   font-size: 11px;
   font-weight: 700;
@@ -936,7 +936,7 @@ p {
 .roadmap-status.next,
 .stage-progress-pill.next {
   color: #d6e3c6;
-  background: rgba(122, 158, 88, 0.2);
+  background: rgba(182, 162, 122, 0.2);
 }
 
 .priority-title,
@@ -1186,7 +1186,7 @@ p {
 
 .check-toggle input:checked + .check-box {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--brand), #9dbe7c);
+  background: linear-gradient(135deg, var(--brand), #e6d7b5);
 }
 
 .check-toggle input:checked + .check-box::after {
@@ -1306,8 +1306,8 @@ p {
 }
 
 .swot-s {
-  border-top-color: #7a9e58;
-  background: linear-gradient(180deg, rgba(122, 158, 88, 0.14), rgba(255, 255, 255, 0.02));
+  border-top-color: #c7b48d;
+  background: linear-gradient(180deg, rgba(182, 162, 122, 0.14), rgba(255, 255, 255, 0.02));
 }
 
 .swot-w {
@@ -1441,7 +1441,7 @@ td:nth-child(2) {
   color: #cfe0bd;
   font-weight: 700;
   background:
-    radial-gradient(circle at 80% 20%, rgba(122, 158, 88, 0.2), transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(182, 162, 122, 0.2), transparent 40%),
     rgba(255, 255, 255, 0.04);
 }
 
@@ -1628,3 +1628,6 @@ td:nth-child(2) {
     transform: translateX(0);
   }
 }
+
+/* Deep-forest customer portal theme. Authentication and dashboard scripts are unchanged. */
+:root{--line:rgba(246,244,237,.12);--line-strong:rgba(246,244,237,.22)}

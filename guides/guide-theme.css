@@ -1,22 +1,22 @@
 :root {
-  --guide-primary: #5C7A3E;
-  --guide-primary-light: #7A9E58;
-  --guide-primary-dark: #3F5B28;
-  --guide-accent: #A8B89A;
-  --guide-bg: #FAF8F4;
-  --guide-surface: rgba(250, 248, 244, 0.94);
-  --guide-card: #FFFEFB;
-  --guide-text: #2C2C2C;
-  --guide-text-soft: #5A5A5A;
-  --guide-text-muted: #8A8A8A;
-  --guide-border: #DDD9D0;
-  --guide-shadow: 0 24px 60px rgba(63, 91, 40, 0.08);
+  --guide-primary: #285c47;
+  --guide-primary-light: #44755c;
+  --guide-primary-dark: #173a2f;
+  --guide-accent: #b6a27a;
+  --guide-bg: #fefdf9;
+  --guide-surface: rgba(254, 253, 249, 0.94);
+  --guide-card: #ffffff;
+  --guide-text: #202c25;
+  --guide-text-soft: #526259;
+  --guide-text-muted: #657168;
+  --guide-border: #dcded7;
+  --guide-shadow: 0 24px 60px rgba(23, 58, 47, 0.08);
 }
 
 body {
   background:
-    radial-gradient(ellipse 65% 75% at 82% 12%, rgba(92, 122, 62, 0.12) 0%, transparent 62%),
-    radial-gradient(ellipse 42% 55% at 12% 86%, rgba(92, 122, 62, 0.08) 0%, transparent 68%),
+    radial-gradient(ellipse 65% 75% at 82% 12%, rgba(40, 92, 71, 0.12) 0%, transparent 62%),
+    radial-gradient(ellipse 42% 55% at 12% 86%, rgba(40, 92, 71, 0.08) 0%, transparent 68%),
     var(--guide-bg) !important;
   color: var(--guide-text) !important;
   max-width: none !important;
@@ -52,8 +52,8 @@ body > * {
   overflow: hidden;
   padding: 3rem clamp(1.25rem, 3vw, 2.75rem);
   margin: 0 auto 1.4rem;
-  border: 1px solid rgba(92, 122, 62, 0.16);
-  background: linear-gradient(135deg, rgba(255,255,255,0.55), rgba(250,248,244,0.94));
+  border: 1px solid rgba(40, 92, 71, 0.16);
+  background: linear-gradient(135deg, rgba(255,255,255,0.55), rgba(254, 253, 249,0.94));
   box-shadow: var(--guide-shadow);
 }
 
@@ -64,7 +64,7 @@ body > * {
   width: 340px;
   height: 340px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(92, 122, 62, 0.15) 0%, rgba(92, 122, 62, 0) 70%);
+  background: radial-gradient(circle, rgba(40, 92, 71, 0.15) 0%, rgba(40, 92, 71, 0) 70%);
 }
 
 .guide-hero::after {
@@ -83,8 +83,8 @@ body > * {
   gap: 0.45rem;
   padding: 0.38rem 0.95rem !important;
   border-radius: 999px !important;
-  border: 1px solid rgba(92, 122, 62, 0.18);
-  background: rgba(92, 122, 62, 0.09) !important;
+  border: 1px solid rgba(40, 92, 71, 0.18);
+  background: rgba(40, 92, 71, 0.09) !important;
   color: var(--guide-primary) !important;
   font-family: 'Hahmlet', serif !important;
   font-size: 0.68rem !important;
@@ -120,7 +120,7 @@ body > * {
   margin-top: 1.3rem;
   padding: 1rem 1.1rem;
   border-left: 3px solid var(--guide-primary);
-  background: rgba(92, 122, 62, 0.06);
+  background: rgba(40, 92, 71, 0.06);
 }
 
 .guide-advisor-label {
@@ -141,7 +141,7 @@ body > * {
 
 .guide-article {
   padding: clamp(1.25rem, 3vw, 2rem);
-  border: 1px solid rgba(92, 122, 62, 0.12);
+  border: 1px solid rgba(40, 92, 71, 0.12);
   background: var(--guide-surface);
   box-shadow: var(--guide-shadow);
   backdrop-filter: blur(6px);
@@ -190,10 +190,10 @@ body > * {
 .guide-article .cy-month,
 .guide-article .swot-cell,
 .guide-article .analysis-box {
-  border: 1px solid rgba(92, 122, 62, 0.12) !important;
+  border: 1px solid rgba(40, 92, 71, 0.12) !important;
   border-radius: 18px !important;
   background: var(--guide-card) !important;
-  box-shadow: 0 10px 26px rgba(63, 91, 40, 0.05);
+  box-shadow: 0 10px 26px rgba(23, 58, 47, 0.05);
 }
 
 .guide-article .analogy,
@@ -220,7 +220,7 @@ body > * {
 }
 
 .guide-article .tip {
-  background: rgba(92, 122, 62, 0.08) !important;
+  background: rgba(40, 92, 71, 0.08) !important;
 }
 
 .guide-article .tip p,
@@ -249,7 +249,7 @@ body > * {
 .guide-article .footer {
   margin-top: 1.6rem !important;
   padding-top: 1rem;
-  border-top: 1px solid rgba(92, 122, 62, 0.12);
+  border-top: 1px solid rgba(40, 92, 71, 0.12);
   font-family: 'Hahmlet', serif !important;
   color: var(--guide-text-muted) !important;
 }
@@ -261,7 +261,7 @@ body > * {
 
 .guide-back-btn {
   border-radius: 999px !important;
-  box-shadow: 0 12px 30px rgba(63, 91, 40, 0.05);
+  box-shadow: 0 12px 30px rgba(23, 58, 47, 0.05);
 }
 
 @media (max-width: 860px) {
@@ -277,3 +277,16 @@ body > * {
     padding: 1rem;
   }
 }
+
+/* Editorial JW Financial guide theme; figures and semantic colors stay intact. */
+.guide-shell{max-width:1120px}
+.guide-hero{background:#f6f4ed;border:1px solid #dcded7;box-shadow:none}
+.guide-hero::before{opacity:.35}
+.guide-hero::after{background:#b6a27a}
+.guide-hero h1{color:#173a2f!important;letter-spacing:-.04em}
+.guide-hero .chip{border-color:#d7d1bf;background:#fefdf9!important;color:#725d3b!important;font-weight:700}
+.guide-advisor-note{border-left-color:#b6a27a;background:#fefdf9}
+.guide-article{background:#fff;box-shadow:0 12px 36px rgba(23,58,47,.04)}
+.guide-article .tip{background:#f6f4ed!important}
+.guide-back-btn{background:#173a2f!important;color:#fff!important;border-color:#173a2f!important}
+.guide-back-btn:hover{background:#112b23!important}

@@ -8,15 +8,15 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
   :root {
-    --primary:#3b5bdb; --primary-light:#e7f0ff; --accent:#f76707; --green:#2f9e44;
-    --gray-50:#f8f9fa; --gray-100:#f1f3f5; --gray-200:#e9ecef; --gray-400:#ced4da;
-    --gray-600:#868e96; --gray-800:#343a40; --border-r:12px; --shadow:0 2px 12px rgba(0,0,0,.08);
+    --primary:#285c47; --primary-light:#eaf0eb; --accent:#8a724d; --green:#2f9e44;
+    --gray-50:#fefdf9; --gray-100:#f6f4ed; --gray-200:#e5e7e0; --gray-400:#dcded7;
+    --gray-600:#657168; --gray-800:#202c25; --border-r:12px; --shadow:0 2px 12px rgba(0,0,0,.08);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--gray-50);color:var(--gray-800);min-height:100vh}
 
   /* Header */
-  .header{background:linear-gradient(135deg,#1a237e 0%,#3b5bdb 60%,#5c7cfa 100%);color:#fff;padding:32px 24px 28px;text-align:center}
+  .header{background:linear-gradient(135deg,#112b23 0%,#285c47 60%,#44755c 100%);color:#fff;padding:32px 24px 28px;text-align:center}
   .header h1{font-size:1.7rem;font-weight:800;letter-spacing:-.5px}
   .header p{margin-top:6px;font-size:.9rem;opacity:.85}
   .badge-row{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
@@ -61,7 +61,7 @@
   .editable:focus{border-color:var(--primary)}
   .weight-input{width:52px}
   .tag{display:inline-block;padding:2px 7px;border-radius:10px;font-size:.7rem;font-weight:600;white-space:nowrap}
-  .tag-domestic{background:#dbe4ff;color:#364fc7}
+  .tag-domestic{background:#e5eee6;color:#173a2f}
   .tag-global{background:#fff3bf;color:#e67700}
   .tag-bond{background:#d3f9d8;color:#2b8a3e}
   .tag-asset{background:#f3d9fa;color:#862e9c}
@@ -99,7 +99,7 @@
   .btn-del:hover{background:#fff0f0}
 
   /* ── 분배금 구조 ── */
-  .formula-box{background:linear-gradient(135deg,#f0f4ff,#fff);border:1.5px solid #c5cfe8;border-radius:12px;padding:20px;margin-bottom:20px}
+  .formula-box{background:linear-gradient(135deg,#f6f4ed,#fff);border:1.5px solid #dcded7;border-radius:12px;padding:20px;margin-bottom:20px}
   .formula-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;font-size:1rem;font-weight:700}
   .f-total{background:var(--primary);color:#fff;padding:8px 18px;border-radius:8px;font-size:1.05rem}
   .f-eq{color:var(--gray-600);font-size:1.2rem}
@@ -110,14 +110,14 @@
   .formula-note strong{color:var(--primary)}
 
   /* 분배금 구조 테이블 */
-  .tax-table th{background:#f0f4ff}
+  .tax-table th{background:#f6f4ed}
   .tax-table .tax-free-col{color:#2f9e44;font-weight:700}
   .tax-table .tax-col{color:#e03131;font-weight:700}
   .tax-table .net-col{color:var(--primary);font-weight:700}
   .pct-bar{display:flex;height:6px;border-radius:3px;overflow:hidden;margin-top:3px}
   .pct-free{background:#69db7c}
   .pct-taxed{background:#ffa94d}
-  .tax-total-row{background:#f0f4ff;font-weight:700}
+  .tax-total-row{background:#f6f4ed;font-weight:700}
 
   /* ── 선정 상품 요약 ── */
   .product-grid{display:flex;flex-direction:column;gap:14px}
@@ -173,6 +173,9 @@
   }
 </style>
 <link rel="stylesheet" href="assets/jw-typography.css">
+<style>
+.header{background:linear-gradient(135deg,#112b23,#173a2f 65%,#285c47)}.header h1{letter-spacing:-.035em}.card{border:1px solid #dcded7}.formula-box{background:#f6f4ed}.modal-search:focus{outline:2px solid #b6a27a;outline-offset:2px}
+</style>
 </head>
 <body>
 

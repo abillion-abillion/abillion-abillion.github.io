@@ -13,13 +13,13 @@
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
         body {
             font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
-            background-color: #f8fafc;
+            background-color: #fefdf9;
         }
         .card {
             background: #ffffff;
             border-radius: 1rem;
             box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e2e8f0;
+            border: 1px solid #dcded7;
         }
         input[type="number"]::-webkit-inner-spin-button,
         input[type="number"]::-webkit-outer-spin-button {
@@ -27,6 +27,19 @@
             margin: 0;
         }
     </style>
+<style>
+
+/* Tailwind presentation overrides; calculation code and input identifiers remain untouched. */
+body>div>header,header.bg-gradient-to-r{background:linear-gradient(140deg,#112b23,#173a2f 65%,#285c47)}
+.bg-indigo-500{background-color:#44755c!important}.text-indigo-200{color:#e6d7b5!important}
+.text-indigo-600,.text-indigo-700,.text-indigo-900{color:#285c47!important}
+.text-indigo-300,.text-indigo-400{color:#b6a27a!important}
+.bg-indigo-50{background-color:#f6f4ed!important}.border-indigo-600{border-color:#285c47!important}
+.border-indigo-200,.border-indigo-100{border-color:#dcded7!important}
+.focus\:ring-indigo-500:focus{--tw-ring-color:#b6a27a!important}
+.bg-slate-50{background-color:#f6f4ed!important}
+
+</style>
 </head>
 <body class="text-slate-800 p-4 md:p-8">
     <div class="max-w-6xl mx-auto space-y-6">

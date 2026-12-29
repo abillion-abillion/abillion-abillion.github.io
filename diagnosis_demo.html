@@ -13,14 +13,14 @@
 
   <style>
     :root {
-      --gold: #c9a96e;
-      --gold-light: #e8d5b0;
-      --dark: #0e0e0e;
-      --dark-2: #161616;
-      --dark-3: #1f1f1f;
-      --text: #e8e4dc;
+      --gold: #b6a27a;
+      --gold-light: #e6d7b5;
+      --dark: #112b23;
+      --dark-2: #173a2f;
+      --dark-3: #204539;
+      --text: #f6f4ed;
       --text-muted: #888;
-      --border: rgba(201,169,110,0.15);
+      --border: rgba(182,162,122,0.15);
       --green: #4caf7d;
       --red: #e05a5a;
     }
@@ -30,8 +30,8 @@
 
     /* ── 상단 데모 배너 ── */
     .demo-banner {
-      background: linear-gradient(90deg, rgba(201,169,110,0.15), rgba(201,169,110,0.05));
-      border-bottom: 1px solid rgba(201,169,110,0.3);
+      background: linear-gradient(90deg, rgba(182,162,122,0.15), rgba(182,162,122,0.05));
+      border-bottom: 1px solid rgba(182,162,122,0.3);
       padding: 0.85rem 2rem;
       display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap;
       position: sticky; top: 0; z-index: 50;
@@ -55,8 +55,8 @@
 
     /* ── 리포트 카드 ── */
     #reportCard {
-      background: #0a0f18;
-      border: 1px solid rgba(201,169,110,0.3);
+      background: #112b23;
+      border: 1px solid rgba(182,162,122,0.3);
       padding: 2.8rem;
       position: relative;
       overflow: hidden;
@@ -70,7 +70,7 @@
       content: '';
       position: absolute; top: -80px; right: -80px;
       width: 320px; height: 320px;
-      background: radial-gradient(circle, rgba(201,169,110,0.06) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(182,162,122,0.06) 0%, transparent 65%);
       pointer-events: none;
     }
 
@@ -81,7 +81,7 @@
     }
     .brand-logo { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.5rem; }
     .brand-emblem {
-      width: 32px; height: 32px; border: 1px solid rgba(201,169,110,0.5);
+      width: 32px; height: 32px; border: 1px solid rgba(182,162,122,0.5);
       display: flex; align-items: center; justify-content: center;
       font-family: 'Playfair Display', serif; font-size: 0.8rem; color: var(--gold);
     }
@@ -107,7 +107,7 @@
     }
     .score-ring-inner {
       width: 100px; height: 100px; border-radius: 50%;
-      background: #0a0f18;
+      background: #112b23;
       display: flex; flex-direction: column; align-items: center; justify-content: center;
       position: absolute;
     }
@@ -117,8 +117,8 @@
     .score-grade-wrap { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
     .grade-badge {
       padding: 0.3rem 0.9rem;
-      background: linear-gradient(135deg, rgba(201,169,110,0.2), rgba(201,169,110,0.08));
-      border: 1px solid rgba(201,169,110,0.4);
+      background: linear-gradient(135deg, rgba(182,162,122,0.2), rgba(182,162,122,0.08));
+      border: 1px solid rgba(182,162,122,0.4);
       font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--gold);
     }
     .grade-label { font-size: 0.75rem; color: #888; letter-spacing: 0.08em; }
@@ -159,7 +159,7 @@
     }
     .radar-wrap::before {
       content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(201,169,110,0.04) 0%, transparent 70%);
+      background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(182,162,122,0.04) 0%, transparent 70%);
     }
 
     /* ── 강점 / 약점 ── */
@@ -171,8 +171,8 @@
 
     /* ── 맞춤 메시지 ── */
     .insight-box {
-      background: linear-gradient(135deg, rgba(201,169,110,0.07), rgba(201,169,110,0.03));
-      border: 1px solid rgba(201,169,110,0.22);
+      background: linear-gradient(135deg, rgba(182,162,122,0.07), rgba(182,162,122,0.03));
+      border: 1px solid rgba(182,162,122,0.22);
       padding: 1.8rem 2rem; margin-bottom: 2rem; position: relative; overflow: hidden;
     }
     .insight-box::before {
@@ -183,18 +183,18 @@
       pointer-events: none;
     }
     .insight-eyebrow { font-size: 0.6rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.8rem; }
-    .insight-text { font-family: 'Noto Serif KR', serif; font-size: 0.9rem; line-height: 1.9; color: #d0ccc4; padding-left: 1rem; }
+    .insight-text { font-family: 'Noto Serif KR', serif; font-size: 0.9rem; line-height: 1.9; color: #e2e7df; padding-left: 1rem; }
     .insight-highlight { color: var(--gold-light); font-weight: 600; }
 
     /* ── 컨설팅 CTA ── */
     .cta-box {
-      background: linear-gradient(135deg, #0d1b2e 0%, #0e1520 50%, #0a0f18 100%);
-      border: 1px solid rgba(201,169,110,0.35);
+      background: linear-gradient(135deg, #285c47 0%, #173a2f 50%, #112b23 100%);
+      border: 1px solid rgba(182,162,122,0.35);
       padding: 2.2rem 2.4rem; text-align: center; position: relative; overflow: hidden;
       margin-bottom: 2rem;
     }
     .cta-box::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
-    .cta-box::before { content: ''; position: absolute; top: -60px; right: -60px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(201,169,110,0.08) 0%, transparent 65%); }
+    .cta-box::before { content: ''; position: absolute; top: -60px; right: -60px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(182,162,122,0.08) 0%, transparent 65%); }
     .cta-eyebrow { font-size: 0.62rem; letter-spacing: 0.28em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.8rem; }
     .cta-title { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 400; line-height: 1.45; margin-bottom: 0.9rem; }
     .cta-title em { font-style: italic; color: var(--gold); }
@@ -207,11 +207,11 @@
     }
     .cta-btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
     .cta-btn-secondary {
-      padding: 0.85rem 2.2rem; border: 1px solid rgba(201,169,110,0.5); color: var(--gold);
+      padding: 0.85rem 2.2rem; border: 1px solid rgba(182,162,122,0.5); color: var(--gold);
       font-size: 0.82rem; letter-spacing: 0.08em;
       text-decoration: none; transition: background 0.2s, transform 0.15s; display: inline-block;
     }
-    .cta-btn-secondary:hover { background: rgba(201,169,110,0.08); transform: translateY(-1px); }
+    .cta-btn-secondary:hover { background: rgba(182,162,122,0.08); transform: translateY(-1px); }
     .cta-disclaimer { font-size: 0.65rem; color: #555; margin-top: 1rem; }
 
     /* ── 리포트 푸터 ── */
@@ -229,12 +229,12 @@
     .btn-kakao { flex: 1; min-width: 150px; padding: 0.95rem; background: #FEE500; color: #3A1D1D; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.05em; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem; transition: opacity 0.2s; }
     .btn-kakao:hover { opacity: 0.88; }
     .btn-consult { flex: 1; min-width: 150px; padding: 0.95rem; border: 1px solid var(--gold); color: var(--gold); background: transparent; font-size: 0.82rem; letter-spacing: 0.06em; cursor: pointer; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 0.5rem; transition: background 0.2s; }
-    .btn-consult:hover { background: rgba(201,169,110,0.08); }
+    .btn-consult:hover { background: rgba(182,162,122,0.08); }
 
     /* ── 로딩 ── */
     .loading-overlay { position: fixed; inset: 0; background: rgba(10,10,10,0.92); z-index: 200; display: none; align-items: center; justify-content: center; flex-direction: column; gap: 1.2rem; }
     .loading-overlay.active { display: flex; }
-    .loading-spinner { width: 40px; height: 40px; border: 2px solid rgba(201,169,110,0.2); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; }
+    .loading-spinner { width: 40px; height: 40px; border: 2px solid rgba(182,162,122,0.2); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; }
     .loading-text { font-size: 0.85rem; color: var(--gold-light); letter-spacing: 0.1em; }
 
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -266,6 +266,9 @@
   if(window.wcs) { wcs_do(); }
 </script>
 <link rel="stylesheet" href="assets/jw-typography.css">
+<style>
+body{--text-muted:#afbeb4}
+</style>
 </head>
 <body>
 
