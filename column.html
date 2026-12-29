@@ -250,8 +250,18 @@
 <link rel="stylesheet" href="assets/jw-typography.css">
 <link rel="stylesheet" href="assets/jw-navigation.css">
 <script src="assets/jw-navigation.js" defer></script>
-</head>
-<body>
+
+<style id="jw-editorial-20261229">
+:root{--primary:#285c47;--primary-light:#44755c;--primary-dark:#173a2f;--bg:#fefdf9;--bg-tint:#f6f4ed;--surface:#fff;--white:#fff;--text-primary:#202c25;--text-secondary:#526259;--text-muted:#657168;--border:#dcded7;--border-light:#e5e7e0}
+#jw-site-header .jw-nav-cta{background:#173a2f;border-color:#173a2f}#jw-site-header .jw-nav-cta:hover{background:#285c47}
+.editorial-filter{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 26px;padding:13px 0;border-bottom:1px solid var(--border)}.editorial-filter label{font-size:13px;font-weight:700;color:var(--primary-dark)}.editorial-filter input,.editorial-filter select{font:inherit;font-size:14px;border:1px solid var(--border);background:var(--surface);padding:10px 13px;color:var(--text-primary);min-height:40px}.editorial-filter input{flex:1;min-width:160px}.editorial-empty{padding:20px 0;color:var(--text-muted);font-size:14px}[hidden]{display:none!important}
+</style>
+
+<style>
+.hero{min-height:0;display:block;max-width:1200px;margin:0 auto;text-align:left;padding:55px 40px 25px}.hero:before,.hero-divider{display:none}.hero .hero-label{opacity:1;animation:none;color:var(--primary);letter-spacing:.12em;font-weight:750;font-size:12px;margin:0 0 12px}.hero h1{opacity:1;animation:none;font-weight:650;letter-spacing:-.06em;line-height:1.42;font-size:clamp(34px,4.3vw,54px);color:var(--primary-dark)}.hero h1 em{font-style:normal;color:inherit}.hero p{opacity:1;animation:none;color:var(--text-secondary);font-size:15px;max-width:720px;line-height:1.8}.section-block{max-width:1200px;padding:30px 40px 48px}.section-header{border-bottom:1px solid var(--text-primary)}.section-title{font-size:25px;letter-spacing:-.04em}.section-title em{font-style:normal}.media-card-feature:first-of-type{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:27px;align-items:center}.media-card-feature:first-of-type .mc-feature-thumb{width:100%;height:auto;aspect-ratio:16/9}.media-card-feature:first-of-type .mc-feature-body{padding:0}.media-card-feature:first-of-type .mc-title{font-size:clamp(23px,2.6vw,35px);line-height:1.45;letter-spacing:-.045em}.mc-title,.mc-body .mc-title{font-size:18px;letter-spacing:-.035em}.mc-excerpt,.mc-body .mc-excerpt{font-size:14px}.mc-meta{font-size:12px;flex-wrap:wrap}.mc-category{font-size:11px;letter-spacing:.05em;font-weight:700}.media-card,.media-card-feature{padding:20px 0}.col-card{border:0;border-bottom:1px solid var(--border);box-shadow:none;background:transparent;opacity:1;transform:none;animation:none}.col-info{padding:14px 0 18px}.col-title{font-size:20px;letter-spacing:-.035em}.col-excerpt{font-size:14px}.blog-grid{gap:25px;grid-template-columns:repeat(3,minmax(0,1fr))}.cta-section{background:var(--primary-dark);color:#fefdf9}.cta-section h2,.cta-section p{color:#fefdf9}.cta-section h2 em{color:#dfcf9e}.cta-section .btn-gold{background:#f6f4ed;color:#173a2f}.cta-section .btn-outline{color:#f6f4ed;border-color:#f6f4ed}
+@media(max-width:700px){.hero{padding:35px 20px 15px}.hero h1{font-size:34px}.section-block{padding:22px 20px 36px}.media-card-feature:first-of-type{display:block}.media-card-feature:first-of-type .mc-feature-body{padding-top:15px}.mc-feature-thumb{width:38%;height:auto;aspect-ratio:16/10}.mc-feature-body{padding-left:13px;min-width:0}.mc-title,.mc-body .mc-title{font-size:17px}.mc-excerpt,.mc-body .mc-excerpt{font-size:13px}.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.col-title{font-size:16px}.col-excerpt{font-size:12px}.section-title{font-size:21px}}
+</style></head>
+<body data-jw-nav-offset="true">
 <!-- Shared navigation: keep links identical across public content pages. -->
 <header id="jw-site-header" class="jw-site-header"><div class="jw-nav-inner">
 <a class="jw-nav-brand" href="index.html" aria-label="JW Financial 홈"><img src="jw_financial_briefcase_icon.svg" width="30" height="30" alt=""><span>JW Financial<small>남진우 자산관리 컨설팅</small></span></a>
@@ -269,8 +279,8 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-label">Finance Column · 재테크 칼럼</div>
-  <h1>돈에 대한 질문,<br /><em>제대로 답해드립니다</em></h1>
-  <p>500명 이상의 상담 경험에서 나온<br/>실전 재테크 인사이트를 칼럼으로 정리했습니다.</p>
+  <h1>돈을 이해하는<br /><em>새로운 시선.</em></h1>
+  <p>남진우 팀장이 상담 현장에서 얻은 인사이트를 바탕으로 투자와 절세, 자산관리를 쉽게 설명합니다.</p>
   <div class="hero-divider"></div>
 </section>
 
@@ -286,7 +296,7 @@
   </div>
 
   <!-- 뷰어스 스타일 목록 -->
-  <div class="media-list" id="listMedia">
+  <div class="editorial-filter"><label for="column-topic">분류</label><select id="column-topic"><option value="">전체</option><option>투자</option><option>절세</option><option>연금</option><option>금리</option><option>부동산</option></select><label for="column-search">검색</label><input type="search" id="column-search" placeholder="칼럼 제목 또는 키워드"></div><div class="media-list" id="listMedia">
 
     <!-- 뷰어스 칼럼: 현금은 노는 돈? 지금 전문가들이 현금을 늘리는 이유 -->
     <a class="media-card-feature" href="https://theviewers.co.kr/View.aspx?No=4375994" target="_blank" rel="noopener noreferrer">
@@ -816,5 +826,7 @@ function esc(s) {
 }
 </script>
 
-</body>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{const q=document.getElementById('column-search'),topic=document.getElementById('column-topic');const filter=()=>{for(const id of ['listMedia','gridBlog']){const list=document.getElementById(id);let shown=0;for(const card of list.querySelectorAll('a.media-card,a.media-card-feature,a.col-card')){const content=(card.textContent+' '+(card.dataset.tags||'')).toLowerCase();card.hidden=!content.includes(q.value.trim().toLowerCase())||!content.includes(topic.value.toLowerCase());if(!card.hidden)shown++;}let msg=document.getElementById(id+'-empty');if(!msg){msg=document.createElement('p');msg.id=id+'-empty';msg.className='editorial-empty';msg.textContent='조건에 맞는 칼럼이 없습니다.';list.after(msg);}msg.hidden=shown!==0;}};q.addEventListener('input',filter);topic.addEventListener('change',filter);for(const id of ['listMedia','gridBlog'])new MutationObserver(filter).observe(document.getElementById(id),{childList:true,subtree:true});filter();});
+</script></body>
 </html>

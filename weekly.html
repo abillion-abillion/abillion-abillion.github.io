@@ -136,8 +136,17 @@ footer li::before{content:"·"; position:absolute; left:2px; color:var(--accent)
 <link rel="stylesheet" href="assets/jw-typography.css">
 <link rel="stylesheet" href="assets/jw-navigation.css">
 <script src="assets/jw-navigation.js" defer></script>
-</head>
-<body>
+
+<style id="jw-editorial-20261229">
+:root{--primary:#285c47;--primary-light:#44755c;--primary-dark:#173a2f;--bg:#fefdf9;--bg-tint:#f6f4ed;--surface:#fff;--white:#fff;--text-primary:#202c25;--text-secondary:#526259;--text-muted:#657168;--border:#dcded7;--border-light:#e5e7e0}
+#jw-site-header .jw-nav-cta{background:#173a2f;border-color:#173a2f}#jw-site-header .jw-nav-cta:hover{background:#285c47}
+.editorial-filter{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 26px;padding:13px 0;border-bottom:1px solid var(--border)}.editorial-filter label{font-size:13px;font-weight:700;color:var(--primary-dark)}.editorial-filter input,.editorial-filter select{font:inherit;font-size:14px;border:1px solid var(--border);background:var(--surface);padding:10px 13px;color:var(--text-primary);min-height:40px}.editorial-filter input{flex:1;min-width:160px}.editorial-empty{padding:20px 0;color:var(--text-muted);font-size:14px}[hidden]{display:none!important}
+</style>
+<style>
+:root{--wrap:1200px}.hero{background:var(--bg);padding:55px 0 25px;border-bottom:0}.wrap{padding:0 40px}.hero h1{font-size:clamp(34px,4.3vw,54px);letter-spacing:-.06em;font-weight:650;line-height:1.42;color:var(--primary-dark)}.hero p{max-width:720px;line-height:1.75;font-size:15px}.wk{font-size:12px;letter-spacing:.13em}main{padding:25px 0 50px}main h2{font-size:19px;letter-spacing:-.025em;color:var(--text-primary);margin-bottom:12px}.archive-list{border:0;border-top:1px solid var(--text-primary);border-radius:0;background:transparent}.archive-item{padding:22px 0}.archive-row>div{display:grid;grid-template-columns:145px 1fr;gap:18px;align-items:center}.archive-badge{font-size:13px;letter-spacing:0;margin:0}.archive-title{font-size:19px;letter-spacing:-.035em}.who{border-radius:0;background:var(--bg-tint);max-width:600px}.btn{border-radius:0}.archive-arrow{color:var(--primary);font-size:22px}
+@media(max-width:700px){.wrap{padding:0 20px}.hero{padding:35px 0 18px}.hero h1{font-size:34px}.archive-row>div{grid-template-columns:1fr;gap:4px}.archive-item{padding:17px 0}.archive-title{font-size:17px}.archive-badge{font-size:12px}.who{padding:21px}}
+</style></head>
+<body data-jw-nav-offset="true">
 <!-- Shared navigation: keep links identical across public content pages. -->
 <header id="jw-site-header" class="jw-site-header"><div class="jw-nav-inner">
 <a class="jw-nav-brand" href="index.html" aria-label="JW Financial 홈"><img src="jw_financial_briefcase_icon.svg" width="30" height="30" alt=""><span>JW Financial<small>남진우 자산관리 컨설팅</small></span></a>
@@ -151,14 +160,14 @@ footer li::before{content:"·"; position:absolute; left:2px; color:var(--accent)
 
 
 <header class="hero"><div class="wrap">
-  <div class="wk">JW FINANCIAL</div>
-  <h1>주간 시황 아카이브</h1>
+  <div class="wk">JW INSIGHTS · MARKET BRIEF</div>
+  <h1>한 주의 시장,<br>핵심만 정리합니다.</h1>
   <p>매주 금요일 장 마감 후, 그 주 코스피·코스닥의 등락과 수급, 흐름을
      사실과 해설 중심으로 정리해 올립니다. 전망이나 매매 권유는 담지 않습니다.</p>
 </div></header>
 
 <main><div class="wrap">
-  <h2>전 체 목 록</h2>
+  <h2>주간 시황 아카이브</h2><div class="editorial-filter"><label for="week-month">월별 보기</label><select id="week-month"><option value="">전체</option></select><label for="week-search">검색</label><input id="week-search" type="search" placeholder="주차 또는 제목 검색"></div><p id="week-empty" class="editorial-empty" hidden>조건에 맞는 주간 시황이 없습니다.</p>
   <div id="archive-list">
     <div class="state-msg" id="archive-state">목록을 불러오는 중입니다…</div>
   </div>
@@ -317,5 +326,7 @@ footer li::before{content:"·"; position:absolute; left:2px; color:var(--accent)
   });
 </script>
 
-</body>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{const list=document.getElementById('archive-list'),month=document.getElementById('week-month'),query=document.getElementById('week-search'),empty=document.getElementById('week-empty');function filter(){const cards=[...list.querySelectorAll('.archive-item')];const months=[...new Set(cards.map(c=>(c.getAttribute('href').match(/weekly_(\d{2}\.\d{2})_/)||[])[1]).filter(Boolean))];const selected=month.value;if([...month.options].slice(1).map(o=>o.value).join()!==months.join()){month.replaceChildren(new Option('전체',''),...months.map(m=>new Option('20'+m.replace('.','년 ')+'월',m)));month.value=months.includes(selected)?selected:'';}let count=0;for(const c of cards){c.hidden=(month.value&&!c.getAttribute('href').includes('weekly_'+month.value+'_'))||!c.textContent.toLowerCase().includes(query.value.trim().toLowerCase());if(!c.hidden)count++;}empty.hidden=!cards.length||count>0;}query.addEventListener('input',filter);month.addEventListener('change',filter);new MutationObserver(filter).observe(list,{childList:true,subtree:true,characterData:true});filter();});
+</script></body>
 </html>
