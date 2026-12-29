@@ -38,20 +38,20 @@ html{scroll-padding-top:96px}
 @media print{#jw-site-header{display:none}body[data-jw-nav-offset]{padding-top:0}}
 
 /* Weekly detail editions use this shared stylesheet already. Scope to nested weekly-style documents, not root landing pages or guides. New editions inherit the palette. */
-html:has(>head link[href="../assets/jw-navigation.css"]):has(>body>header.hero){
+html:has(>head link[href^="../assets/jw-navigation.css"]):has(>body>header.hero){
   --primary:#285c47;--primary-light:#44755c;--primary-dark:#173a2f;
   --accent:#b6a27a;--bg:#fefdf9;--bg-tint:#f6f4ed;
   --text:#202c25;--text-primary:#202c25;--text-secondary:#526259;--text-muted:#657168;
   --border:#dcded7;--border-light:#e5e7e0
 }
-html:has(>head link[href="../assets/jw-navigation.css"]) body:has(>header.hero):has(>main.article) > header.hero .badge{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#f6f4ed}
-html:has(>head link[href="../assets/jw-navigation.css"]) body[data-jw-nav-offset]>header.hero{padding-top:56px;padding-bottom:48px}
-html:has(>head link[href="../assets/jw-navigation.css"]) body>header.hero:has(>.hero-inner){background:linear-gradient(155deg,#112b23,#173a2f 65%,#285c47);color:#f6f4ed}
-html:has(>head link[href="../assets/jw-navigation.css"]) body>header.hero:has(>.wrap){background:#f6f4ed;border-bottom:1px solid #dcded7}
-html:has(>head link[href="../assets/jw-navigation.css"]) body>header.hero:has(>.wrap) h1{color:#173a2f}
-html:has(>head link[href="../assets/jw-navigation.css"]) body>header.hero h1{letter-spacing:-.035em;line-height:1.28}
-html:has(>head link[href="../assets/jw-navigation.css"]) body>main.article .quick-summary{border-left-color:#b6a27a}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body:has(>header.hero):has(>main.article) > header.hero .badge{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#f6f4ed}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body[data-jw-nav-offset]>header.hero{padding-top:56px;padding-bottom:48px}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body>header.hero:has(>.hero-inner){background:linear-gradient(155deg,#112b23,#173a2f 65%,#285c47);color:#f6f4ed}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body>header.hero:has(>.wrap){background:#f6f4ed;border-bottom:1px solid #dcded7}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body>header.hero:has(>.wrap) h1{color:#173a2f}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body>header.hero h1{letter-spacing:-.035em;line-height:1.28}
+html:has(>head link[href^="../assets/jw-navigation.css"]) body>main.article .quick-summary{border-left-color:#b6a27a}
 @media(max-width:700px){
- html:has(>head link[href="../assets/jw-navigation.css"]) body[data-jw-nav-offset]>header.hero{padding-top:36px;padding-bottom:36px}
- html:has(>head link[href="../assets/jw-navigation.css"]) body>header.hero h1{letter-spacing:-.025em}
+ html:has(>head link[href^="../assets/jw-navigation.css"]) body[data-jw-nav-offset]>header.hero{padding-top:36px;padding-bottom:36px}
+ html:has(>head link[href^="../assets/jw-navigation.css"]) body>header.hero h1{letter-spacing:-.025em}
 }
